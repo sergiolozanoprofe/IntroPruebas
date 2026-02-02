@@ -18,7 +18,7 @@ public class Main {
 
             System.out.print("Introduce la operación (+, -, *, / o palabra): ");
             String opStr = scanner.nextLine();
-            OperationType op = InputParser.parseOperation(opStr);
+            OperationType op = InputParser.parseOperationType(opStr);
 
             System.out.print("Introduce el segundo entero: ");
             String bStr = scanner.nextLine();
